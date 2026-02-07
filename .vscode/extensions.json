@@ -36,7 +36,7 @@
      // Auto-import TS files
     "pmneo.tsimporter",
     // Check package versions
-    "pflannery.vscode-versionlens",
+    "legalfina.npm-version-lens",
     // Github Copilot
     "GitHub.copilot",
 
